@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lado A — Coleção de Vinis</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="vinil-deco" aria-hidden="true"></div>
+        <div>
+            <h1>Lado A</h1>
+            <p class="subtitulo">a coleção que não sai da vitrola</p>
+        </div>
+    </header>
+
+    <main id="container">
+
+        <!-- Div com os inputs e o botão que envia (POST / PUT) -->
+        <div id="formulario">
+            <h2 id="tituloForm">Adicionar disco</h2>
+
+            <div class="campos">
+                <input id="inptAlbum"   placeholder="Nome do álbum">
+                <input id="inptArtista" placeholder="Artista">
+                <input id="inptAno"     placeholder="Ano" type="number" min="1948" max="2100">
+                <input id="inptCapa"    placeholder="Capa (ex: img/ten.png ou URL)">
+            </div>
+
+            <div class="botoes-form">
+                <button id="btnEnviar">Adicionar disco</button>
+                <button id="btnCancelar" class="escondido">Cancelar</button>
+            </div>
+        </div>
+
+        <!-- Tabela preenchida pelo JavaScript (GET + map) -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Capa</th>
+                    <th>Álbum</th>
+                    <th>Artista</th>
+                    <th>Ano</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaCorpo">
+
+            </tbody>
+        </table>
+
+    </main>
+
+    <script src="./index.js" defer></script>
+</body>
+</html>
